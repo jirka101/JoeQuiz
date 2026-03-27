@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Joe Quiz</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="quiz-container" id="quizContainer">
+  <h1 id="question"></h1>
+
+  <div id="multiInputs"></div>
+
+  <div class="input-row">
+    <input type="text" id="answerInput" placeholder="Type your answer..." />
+    <div class="arrow-row">
+      <span id="backBtn">&#8592;</span>
+      <span id="submitBtn">&#8594;</span>
+    </div>
+  </div>
+
+  <div id="score"></div>
+  <div id="highScore"></div>
+</div>
+
+<div class="top-bar">
+  <span id="progress">Question 1/10</span>
+  <span id="timer">01:00</span>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
